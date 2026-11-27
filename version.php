@@ -2,7 +2,7 @@
 defined('MOODLE_INTERNAL') || die();
 
 // Your theme build version
-$plugin->version   = '2026060100'; 
+$plugin->version   = '2026112600'; 
 
 // Matched perfectly to your Moodle 5.1.5+ engine core
 $plugin->requires  = '2025100605'; 
