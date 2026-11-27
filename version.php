@@ -1,15 +1,10 @@
 <?php
 defined('MOODLE_INTERNAL') || die();
 
-// Your theme build version
-$plugin->version   = '2026112600'; 
+$plugin->component = 'theme_neorex';
+$plugin->version   = 2026112600;
+$plugin->requires  = 2025100605;
 
-// Matched perfectly to your Moodle 5.1.5+ engine core
-$plugin->requires  = '2025100605'; 
-
-$plugin->component = 'theme_neorex'; 
-
-// Matched perfectly to your server's Boost core version
 $plugin->dependencies = [
-    'theme_boost' => '2025100600'
+    'theme_boost' => 2025100600
 ];
